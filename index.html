@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supermercado Universe</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-bar">
+      <p id="storeStatus">Sua loja: selecione uma loja</p>
+      <a class="service-button" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
+        WhatsApp / Atendimento
+      </a>
+    </div>
+
+    <div class="main-nav">
+      <a class="logo" href="#home" aria-label="Supermercado Universe - Home">
+        <span>Supermercado</span>
+        Universe
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="primaryMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-menu" id="primaryMenu" aria-label="Menu principal">
+        <a href="#home">Home</a>
+        <a href="#selecionar-loja">Selecionar loja</a>
+        <a href="#lojas">Nossas lojas</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#clube">Clube Universe+</a>
+        <a href="#express">Universe Express</a>
+        <a href="#adega">Adega</a>
+        <a href="#ajuda">Ajuda</a>
+        <a href="#contato">Fale conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="section-kicker">Ofertas da semana</p>
+        <h1>Economia para abastecer sua casa com qualidade.</h1>
+        <p>
+          No Supermercado Universe, voce encontra produtos frescos, precos competitivos
+          e praticidade para comprar do seu jeito.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#ofertas">Ver ofertas</a>
+          <a class="button secondary" href="#selecionar-loja">Escolher minha loja</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shortcut-section" aria-label="Atalhos">
+      <div class="container shortcut-grid">
+        <a class="shortcut-card" href="#ofertas">
+          <span class="shortcut-icon">%</span>
+          <h2>Ofertas da semana</h2>
+          <p>Promocoes selecionadas para economizar nas compras do dia a dia.</p>
+        </a>
+
+        <a class="shortcut-card" href="#clube">
+          <span class="shortcut-icon">+</span>
+          <h2>Clube Universe+</h2>
+          <p>Beneficios exclusivos, descontos especiais e novidades para membros.</p>
+        </a>
+
+        <a class="shortcut-card" href="#express">
+          <span class="shortcut-icon">></span>
+          <h2>Universe Express</h2>
+          <p>Receba itens essenciais em casa com rapidez e atendimento cuidadoso.</p>
+        </a>
+
+        <a class="shortcut-card" href="#lojas">
+          <span class="shortcut-icon">L</span>
+          <h2>Nossas lojas</h2>
+          <p>Encontre a unidade Universe mais perto de voce e veja os servicos.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="offers-section" id="ofertas">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Economia no carrinho</p>
+          <h2>Ofertas da semana</h2>
+          <p>Economize nos produtos mais procurados</p>
+        </div>
+
+        <div class="offers-tools">
+          <label class="search-field" for="productSearch">
+            Buscar produto
+            <input id="productSearch" type="search" placeholder="Digite o nome do produto">
+          </label>
+
+          <div class="category-filters" aria-label="Filtros por categoria">
+            <button class="filter-button is-active" type="button" data-category="todos">Todos</button>
+            <button class="filter-button" type="button" data-category="Hortifruti">Hortifruti</button>
+            <button class="filter-button" type="button" data-category="Açougue">Açougue</button>
+            <button class="filter-button" type="button" data-category="Padaria">Padaria</button>
+            <button class="filter-button" type="button" data-category="Bebidas">Bebidas</button>
+            <button class="filter-button" type="button" data-category="Mercearia">Mercearia</button>
+            <button class="filter-button" type="button" data-category="Limpeza">Limpeza</button>
+          </div>
+        </div>
+
+        <p class="offer-feedback" id="offerFeedback" role="status" aria-live="polite"></p>
+
+        <div class="product-grid weekly-product-grid">
+          <article class="product-card offer-product" data-name="Arroz 5kg" data-category="Mercearia">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Arroz branco em graos">
+              <span class="discount-badge">-18%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Mercearia</p>
+              <h3>Arroz 5kg</h3>
+              <p class="old-price">R$ 29,90</p>
+              <p class="new-price">R$ 24,49</p>
+              <button class="button primary add-list-button" type="button" data-product="Arroz 5kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Feijão 1kg" data-category="Mercearia">
+            <div class="product-image">
+              <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Dry%20beans.jpg?width=700" alt="Feijoes secos">
+              <span class="discount-badge">-15%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Mercearia</p>
+              <h3>Feijao 1kg</h3>
+              <p class="old-price">R$ 9,99</p>
+              <p class="new-price">R$ 8,49</p>
+              <button class="button primary add-list-button" type="button" data-product="Feijão 1kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Café 500g" data-category="Mercearia">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" alt="Graos de cafe torrados">
+              <span class="discount-badge">-22%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Mercearia</p>
+              <h3>Cafe 500g</h3>
+              <p class="old-price">R$ 18,90</p>
+              <p class="new-price">R$ 14,69</p>
+              <button class="button primary add-list-button" type="button" data-product="Café 500g">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Óleo de soja" data-category="Mercearia">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80" alt="Garrafa de oleo de cozinha">
+              <span class="discount-badge">-16%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Mercearia</p>
+              <h3>Óleo de soja</h3>
+              <p class="old-price">R$ 8,99</p>
+              <p class="new-price">R$ 7,49</p>
+              <button class="button primary add-list-button" type="button" data-product="Óleo de soja">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Leite integral" data-category="Laticínios">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=700&q=80" alt="Garrafa de leite e copo">
+              <span class="discount-badge">-12%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Laticinios</p>
+              <h3>Leite integral</h3>
+              <p class="old-price">R$ 5,69</p>
+              <p class="new-price">R$ 4,99</p>
+              <button class="button primary add-list-button" type="button" data-product="Leite integral">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Ovos 30 unidades" data-category="Hortifruti">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=700&q=80" alt="Ovos em uma caixa">
+              <span class="discount-badge">-14%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Hortifruti</p>
+              <h3>Ovos 30 unidades</h3>
+              <p class="old-price">R$ 24,90</p>
+              <p class="new-price">R$ 21,39</p>
+              <button class="button primary add-list-button" type="button" data-product="Ovos 30 unidades">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Coca-Cola 2L" data-category="Bebidas">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=700&q=80" alt="Copos com refrigerante escuro">
+              <span class="discount-badge">-10%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Bebidas</p>
+              <h3>Coca-Cola 2L</h3>
+              <p class="old-price">R$ 10,99</p>
+              <p class="new-price">R$ 9,89</p>
+              <button class="button primary add-list-button" type="button" data-product="Coca-Cola 2L">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Carne bovina kg" data-category="Açougue">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=700&q=80" alt="Corte de carne bovina">
+              <span class="discount-badge">-20%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Açougue</p>
+              <h3>Carne bovina kg</h3>
+              <p class="old-price">R$ 49,90</p>
+              <p class="new-price">R$ 39,90</p>
+              <button class="button primary add-list-button" type="button" data-product="Carne bovina kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Frango kg" data-category="Açougue">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=700&q=80" alt="Frango fresco sobre tabua">
+              <span class="discount-badge">-17%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Açougue</p>
+              <h3>Frango kg</h3>
+              <p class="old-price">R$ 14,99</p>
+              <p class="new-price">R$ 12,49</p>
+              <button class="button primary add-list-button" type="button" data-product="Frango kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Banana prata kg" data-category="Hortifruti">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=700&q=80" alt="Cacho de bananas">
+              <span class="discount-badge">-25%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Hortifruti</p>
+              <h3>Banana prata kg</h3>
+              <p class="old-price">R$ 7,99</p>
+              <p class="new-price">R$ 5,99</p>
+              <button class="button primary add-list-button" type="button" data-product="Banana prata kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Pão francês kg" data-category="Padaria">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Paes frescos de padaria">
+              <span class="discount-badge">-11%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Padaria</p>
+              <h3>Pão francês kg</h3>
+              <p class="old-price">R$ 18,90</p>
+              <p class="new-price">R$ 16,79</p>
+              <button class="button primary add-list-button" type="button" data-product="Pão francês kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card offer-product" data-name="Sabão em pó" data-category="Limpeza">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?auto=format&fit=crop&w=700&q=80" alt="Produtos de limpeza em uma area clara">
+              <span class="discount-badge">-19%</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Limpeza</p>
+              <h3>Sabão em pó</h3>
+              <p class="old-price">R$ 22,90</p>
+              <p class="new-price">R$ 18,49</p>
+              <button class="button primary add-list-button" type="button" data-product="Sabão em pó">Adicionar à lista</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="club-offers-section" id="clube-ofertas">
+      <div class="container club-offers-panel">
+        <div class="club-heading">
+          <div>
+            <p class="section-kicker">Exclusivo para membros</p>
+            <h2>Ofertas Clube Universe+</h2>
+            <p>Cadastre-se no clube para acessar preços especiais em produtos selecionados.</p>
+          </div>
+          <a class="button club-button" href="#clube">Entrar no Clube Universe+</a>
+        </div>
+
+        <div class="club-product-grid">
+          <article class="product-card club-product">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1580910365203-91ea9115a319?auto=format&fit=crop&w=700&q=80" alt="Azeite em garrafa de vidro">
+              <span class="club-badge">Clube Universe+</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Mercearia</p>
+              <h3>Azeite 500ml</h3>
+              <p class="old-price">Preço normal: R$ 39,90</p>
+              <p class="member-price">Membro: R$ 32,90</p>
+              <button class="button primary add-list-button" type="button" data-product="Azeite 500ml">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card club-product">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=700&q=80" alt="Queijos variados">
+              <span class="club-badge">Clube Universe+</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Frios</p>
+              <h3>Queijo mussarela kg</h3>
+              <p class="old-price">Preço normal: R$ 44,90</p>
+              <p class="member-price">Membro: R$ 37,90</p>
+              <button class="button primary add-list-button" type="button" data-product="Queijo mussarela kg">Adicionar à lista</button>
+            </div>
+          </article>
+
+          <article class="product-card club-product">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=700&q=80" alt="Bananas maduras">
+              <span class="club-badge">Clube Universe+</span>
+            </div>
+            <div class="product-info">
+              <p class="category">Hortifruti</p>
+              <h3>Combo frutas da semana</h3>
+              <p class="old-price">Preço normal: R$ 29,90</p>
+              <p class="member-price">Membro: R$ 24,90</p>
+              <button class="button primary add-list-button" type="button" data-product="Combo frutas da semana">Adicionar à lista</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="club-section" id="clube">
+      <div class="container">
+        <div class="club-intro">
+          <div>
+            <p class="section-kicker">Beneficios para sua rotina</p>
+            <h2>Clube Universe+</h2>
+            <p>
+              O Clube Universe+ e gratuito e reune ofertas, beneficios e novidades
+              para quem quer economizar mais nas compras do supermercado.
+            </p>
+          </div>
+          <a class="button primary" href="#cadastro-clube">Quero participar</a>
+        </div>
+
+        <div class="club-benefit-grid">
+          <article class="club-benefit-card">
+            <h3>Descontos exclusivos</h3>
+            <p>Precos especiais em produtos selecionados para membros cadastrados.</p>
+          </article>
+          <article class="club-benefit-card">
+            <h3>Ofertas personalizadas</h3>
+            <p>Sugestoes de economia de acordo com sua loja favorita e rotina de compra.</p>
+          </article>
+          <article class="club-benefit-card">
+            <h3>Novidades por WhatsApp</h3>
+            <p>Receba campanhas, avisos e ofertas importantes direto no celular.</p>
+          </article>
+          <article class="club-benefit-card">
+            <h3>Promocoes especiais</h3>
+            <p>Acesse oportunidades por tempo limitado em datas e eventos do Universe.</p>
+          </article>
+        </div>
+
+        <div class="how-it-works">
+          <h3>Como funciona</h3>
+          <div class="steps-grid">
+            <article>
+              <span>1</span>
+              <h4>Cadastre-se</h4>
+              <p>Informe seus dados principais para entrar no clube gratuito.</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h4>Escolha sua loja favorita</h4>
+              <p>Selecione a unidade Universe que voce costuma visitar.</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h4>Aproveite as ofertas do clube</h4>
+              <p>Use os beneficios e acompanhe os precos especiais da semana.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="club-signup-section" id="cadastro-clube">
+      <div class="container signup-layout">
+        <div class="signup-copy">
+          <p class="section-kicker">Cadastro gratuito</p>
+          <h2>Cadastro no Clube Universe+</h2>
+          <p>Preencha o formulario para participar do clube e receber ofertas selecionadas da sua loja favorita.</p>
+        </div>
+
+        <form class="club-form" id="clubForm" novalidate>
+          <div class="form-grid">
+            <label>
+              Nome completo
+              <input id="clubName" name="name" type="text" autocomplete="name" placeholder="Digite seu nome completo" required>
+            </label>
+
+            <label>
+              Telefone
+              <input id="clubPhone" name="phone" type="tel" autocomplete="tel" placeholder="(61) 90000-0000" required>
+            </label>
+
+            <label>
+              CPF opcional
+              <input id="clubCpf" name="cpf" type="text" inputmode="numeric" placeholder="000.000.000-00">
+            </label>
+
+            <label>
+              E-mail opcional
+              <input id="clubEmail" name="email" type="email" autocomplete="email" placeholder="voce@email.com">
+            </label>
+
+            <label class="full-field">
+              Loja favorita
+              <select id="clubFavoriteStore" name="favoriteStore">
+                <option value="">Selecione uma loja</option>
+                <option>Universe QR 405 Samambaia Norte</option>
+                <option>Universe QN 506 Samambaia</option>
+                <option>Universe QNM 22 Ceilandia</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="checkbox-field">
+            <input id="clubConsent" name="consent" type="checkbox">
+            Aceito receber comunicacoes e ofertas
+          </label>
+
+          <p class="form-feedback" id="clubFormFeedback" role="status" aria-live="polite"></p>
+
+          <button class="button primary" type="submit">Cadastrar</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="benefits-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Compra confiavel</p>
+          <h2>Por que comprar no Universe?</h2>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <h3>Preco baixo</h3>
+            <p>Ofertas planejadas para ajudar sua familia a comprar melhor.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Produtos frescos</h3>
+            <p>Hortifruti, padaria e pereciveis com reposicao constante.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Atendimento proximo</h3>
+            <p>Equipe preparada para orientar e resolver sua compra com cuidado.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Entrega em domicilio</h3>
+            <p>Mais praticidade para receber suas compras sem sair de casa.</p>
+          </article>
+          <article class="benefit-card">
+            <h3>Clube de ofertas</h3>
+            <p>Descontos especiais e campanhas para clientes cadastrados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-section" id="selecionar-loja">
+      <div class="container">
+        <div class="store-selector-panel">
+          <div class="section-heading">
+            <p class="section-kicker">Loja favorita</p>
+            <h2>Escolha sua loja Universe</h2>
+            <p>As ofertas podem variar por unidade. Selecione sua região para encontrar a loja ideal para sua compra.</p>
+          </div>
+
+          <div class="store-controls" aria-label="Filtros de loja">
+            <label for="regionSelect">
+              Região ou cidade
+              <select id="regionSelect">
+                <option value="todas">Todas as regiões</option>
+                <option value="Samambaia Norte">Samambaia Norte</option>
+                <option value="Samambaia">Samambaia</option>
+                <option value="Ceilândia">Ceilândia</option>
+              </select>
+            </label>
+            <button class="button secondary location-button" id="useLocationButton" type="button">
+              Usar minha localização
+            </button>
+          </div>
+
+          <p class="store-feedback" id="storeFeedback" role="status" aria-live="polite"></p>
+
+          <div class="store-card-grid">
+            <article class="store-card" data-region="Samambaia Norte" data-store-name="Universe QR 405 Samambaia Norte">
+              <div>
+                <p class="store-region">Samambaia Norte</p>
+                <h3>Universe QR 405 Samambaia Norte</h3>
+                <p><strong>Endereço:</strong> QR 405, Samambaia Norte - DF</p>
+                <p><strong>Telefone:</strong> (61) 3000-0001</p>
+                <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+              </div>
+              <div class="store-actions">
+                <button class="button primary select-store" type="button" data-store="Universe QR 405 Samambaia Norte">Selecionar loja</button>
+                <a class="button outline" href="#lojas">Ver detalhes</a>
+              </div>
+            </article>
+
+            <article class="store-card" data-region="Samambaia" data-store-name="Universe QN 506 Samambaia">
+              <div>
+                <p class="store-region">Samambaia</p>
+                <h3>Universe QN 506 Samambaia</h3>
+                <p><strong>Endereço:</strong> QN 506, Samambaia - DF</p>
+                <p><strong>Telefone:</strong> (61) 3000-0002</p>
+                <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+              </div>
+              <div class="store-actions">
+                <button class="button primary select-store" type="button" data-store="Universe QN 506 Samambaia">Selecionar loja</button>
+                <a class="button outline" href="#lojas">Ver detalhes</a>
+              </div>
+            </article>
+
+            <article class="store-card" data-region="Ceilândia" data-store-name="Universe QNM 22 Ceilândia">
+              <div>
+                <p class="store-region">Ceilândia</p>
+                <h3>Universe QNM 22 Ceilândia</h3>
+                <p><strong>Endereço:</strong> QNM 22, Ceilândia - DF</p>
+                <p><strong>Telefone:</strong> (61) 3000-0003</p>
+                <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+              </div>
+              <div class="store-actions">
+                <button class="button primary select-store" type="button" data-store="Universe QNM 22 Ceilândia">Selecionar loja</button>
+                <a class="button outline" href="#lojas">Ver detalhes</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stores-list-section" id="lojas">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Unidades Universe</p>
+          <h2>Nossas lojas</h2>
+          <p>Veja os contatos, serviços e horários das unidades disponíveis nesta primeira versão do site.</p>
+        </div>
+
+        <div class="full-store-grid">
+          <article class="full-store-card" data-store-name="Universe QR 405 Samambaia Norte">
+            <h3>Universe QR 405 Samambaia Norte</h3>
+            <p><strong>Endereço:</strong> QR 405, Samambaia Norte - DF</p>
+            <p><strong>WhatsApp:</strong> (61) 90000-0001</p>
+            <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+            <p><strong>Serviços:</strong> Açougue, padaria, hortifruti, adega e entrega em domicílio.</p>
+            <div class="store-actions">
+              <a class="button outline" href="https://www.google.com/maps/search/?api=1&query=QR+405+Samambaia+Norte+DF" target="_blank" rel="noopener">Como chegar</a>
+              <a class="button primary" href="#ofertas">Ver ofertas dessa loja</a>
+            </div>
+          </article>
+
+          <article class="full-store-card" data-store-name="Universe QN 506 Samambaia">
+            <h3>Universe QN 506 Samambaia</h3>
+            <p><strong>Endereço:</strong> QN 506, Samambaia - DF</p>
+            <p><strong>WhatsApp:</strong> (61) 90000-0002</p>
+            <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+            <p><strong>Serviços:</strong> Açougue, frios, hortifruti, clube de ofertas e retirada expressa.</p>
+            <div class="store-actions">
+              <a class="button outline" href="https://www.google.com/maps/search/?api=1&query=QN+506+Samambaia+DF" target="_blank" rel="noopener">Como chegar</a>
+              <a class="button primary" href="#ofertas">Ver ofertas dessa loja</a>
+            </div>
+          </article>
+
+          <article class="full-store-card" data-store-name="Universe QNM 22 Ceilândia">
+            <h3>Universe QNM 22 Ceilândia</h3>
+            <p><strong>Endereço:</strong> QNM 22, Ceilândia - DF</p>
+            <p><strong>WhatsApp:</strong> (61) 90000-0003</p>
+            <p><strong>Horário:</strong> Segunda a sábado, 7h às 21h</p>
+            <p><strong>Serviços:</strong> Padaria, mercearia completa, adega, entrega em domicílio e atendimento pelo WhatsApp.</p>
+            <div class="store-actions">
+              <a class="button outline" href="https://www.google.com/maps/search/?api=1&query=QNM+22+Ceilandia+DF" target="_blank" rel="noopener">Como chegar</a>
+              <a class="button primary" href="#ofertas">Ver ofertas dessa loja</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="express-section" id="express">
+      <div class="container express-layout">
+        <div class="express-copy">
+          <p class="section-kicker">Entrega em domicílio</p>
+          <h2>Universe Express</h2>
+          <p>Peça seus produtos pelo atendimento da loja e receba em casa com praticidade.</p>
+          <button class="button primary" id="expressWhatsAppButton" type="button">Pedir pelo WhatsApp</button>
+        </div>
+
+        <div class="express-card-grid">
+          <article class="express-card">
+            <span>1</span>
+            <h3>Escolha sua loja</h3>
+            <p>Selecione a unidade mais próxima para consultar ofertas, horários e atendimento.</p>
+          </article>
+          <article class="express-card">
+            <span>2</span>
+            <h3>Peça pelo WhatsApp</h3>
+            <p>Envie sua lista para a equipe da loja e confirme os itens disponíveis.</p>
+          </article>
+          <article class="express-card">
+            <span>3</span>
+            <h3>Receba em casa</h3>
+            <p>Combine a entrega e acompanhe as orientações passadas pelo atendimento.</p>
+          </article>
+        </div>
+
+        <div class="coverage-box">
+          <h3>Área de cobertura</h3>
+          <p>Samambaia, Ceilândia, Taguatinga e regiões próximas.</p>
+          <strong>Consulte disponibilidade e taxas por unidade.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="wine-section" id="adega">
+      <div class="container">
+        <div class="wine-heading">
+          <div>
+            <p class="section-kicker">Seleção especial</p>
+            <h2>Adega de vinhos</h2>
+            <p>Uma curadoria especial de vinhos para jantares, encontros em família e presentes.</p>
+          </div>
+          <a class="button wine-button" href="#ofertas">Ver ofertas de bebidas</a>
+        </div>
+
+        <div class="wine-filters" aria-label="Filtros de vinho">
+          <button class="wine-filter is-active" type="button" data-wine-category="todos">Todos</button>
+          <button class="wine-filter" type="button" data-wine-category="Tintos">Tintos</button>
+          <button class="wine-filter" type="button" data-wine-category="Brancos">Brancos</button>
+          <button class="wine-filter" type="button" data-wine-category="Espumantes">Espumantes</button>
+          <button class="wine-filter" type="button" data-wine-category="Nacionais">Nacionais</button>
+          <button class="wine-filter" type="button" data-wine-category="Importados">Importados</button>
+        </div>
+
+        <div class="wine-grid">
+          <article class="wine-card" data-wine-type="Tintos" data-wine-origin="Importados">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=700&q=80" alt="Garrafa e taça de vinho tinto">
+            <p class="wine-type">Tinto</p>
+            <h3>Cabernet Sauvignon Reserva</h3>
+            <p><strong>País:</strong> Chile</p>
+            <p class="wine-price">R$ 59,90</p>
+            <p><strong>Harmonização:</strong> carnes vermelhas, massas ao molho e queijos curados.</p>
+          </article>
+
+          <article class="wine-card" data-wine-type="Brancos" data-wine-origin="Importados">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=700&q=80" alt="Taças de vinho em mesa elegante">
+            <p class="wine-type">Branco</p>
+            <h3>Chardonnay</h3>
+            <p><strong>País:</strong> Argentina</p>
+            <p class="wine-price">R$ 49,90</p>
+            <p><strong>Harmonização:</strong> peixes, saladas frescas e frango grelhado.</p>
+          </article>
+
+          <article class="wine-card" data-wine-type="Espumantes" data-wine-origin="Nacionais">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?auto=format&fit=crop&w=700&q=80" alt="Espumante sendo servido em taça">
+            <p class="wine-type">Espumante</p>
+            <h3>Espumante Brut</h3>
+            <p><strong>País:</strong> Brasil</p>
+            <p class="wine-price">R$ 44,90</p>
+            <p><strong>Harmonização:</strong> entradas, sobremesas leves e comemorações.</p>
+          </article>
+
+          <article class="wine-card" data-wine-type="Tintos" data-wine-origin="Importados">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1558001373-7b93ee48ffa0?auto=format&fit=crop&w=700&q=80" alt="Vinho tinto servido em taça">
+            <p class="wine-type">Tinto</p>
+            <h3>Malbec Argentino</h3>
+            <p><strong>País:</strong> Argentina</p>
+            <p class="wine-price">R$ 39,90</p>
+            <p><strong>Harmonização:</strong> pizzas, massas, risotos e carnes assadas.</p>
+          </article>
+
+          <article class="wine-card" data-wine-type="Brancos" data-wine-origin="Nacionais">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=700&q=80" alt="Vinho branco em taça sobre mesa">
+            <p class="wine-type">Branco</p>
+            <h3>Serra do Sol Chardonnay</h3>
+            <p><strong>País:</strong> Brasil</p>
+            <p class="wine-price">R$ 42,90</p>
+            <p><strong>Harmonização:</strong> frutos do mar, queijos suaves e massas leves.</p>
+          </article>
+
+          <article class="wine-card" data-wine-type="Tintos" data-wine-origin="Importados">
+            <img class="wine-image" src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=700&q=80" alt="Garrafa de vinho e taças em comemoração">
+            <p class="wine-type">Tinto</p>
+            <h3>Vinho Português Tinto</h3>
+            <p><strong>País:</strong> Portugal</p>
+            <p class="wine-price">R$ 69,90</p>
+            <p><strong>Harmonização:</strong> bacalhau, carnes assadas, embutidos e queijos maduros.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="help-section" id="ajuda">
+      <div class="container help-layout">
+        <div class="section-heading">
+          <p class="section-kicker">Central de ajuda</p>
+          <h2>Como podemos ajudar?</h2>
+          <p>Encontre respostas rápidas sobre ofertas, lojas, clube, entrega e atendimento.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Como vejo as ofertas da semana?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Acesse a seção Ofertas no menu principal. Você pode buscar por produto ou filtrar por categoria.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Como escolho minha loja?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Entre em Selecionar loja, escolha sua região e clique no botão Selecionar loja no card da unidade desejada.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Como entro no Clube Universe+?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Na seção Clube Universe+, clique em Quero participar e preencha o formulário de cadastro gratuito.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              O Universe faz entrega?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sim. O Universe Express permite solicitar atendimento da loja pelo WhatsApp e consultar entrega em domicílio.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Como falar com atendimento?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Use o botão de WhatsApp no topo, o Universe Express ou envie uma mensagem pelo formulário Fale conosco.</p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              Como vejo o endereço das lojas?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Acesse Nossas lojas para consultar endereço, WhatsApp, horário, serviços e rota de cada unidade.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="container contact-layout">
+        <div>
+          <div class="section-heading">
+            <p class="section-kicker">Fale conosco</p>
+            <h2>Envie sua mensagem</h2>
+            <p>Nossa equipe retorna em breve para ajudar com dúvidas, sugestões e atendimento das unidades.</p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-grid">
+              <label>
+                Nome
+                <input id="contactName" name="name" type="text" autocomplete="name" placeholder="Seu nome" required>
+              </label>
+
+              <label>
+                E-mail
+                <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required>
+              </label>
+
+              <label>
+                Telefone
+                <input id="contactPhone" name="phone" type="tel" autocomplete="tel" placeholder="(61) 90000-0000" required>
+              </label>
+
+              <label>
+                Assunto
+                <input id="contactSubject" name="subject" type="text" placeholder="Sobre o que deseja falar?" required>
+              </label>
+
+              <label class="full-field">
+                Mensagem
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Digite sua mensagem" required></textarea>
+              </label>
+            </div>
+
+            <p class="form-feedback" id="contactFormFeedback" role="status" aria-live="polite"></p>
+            <button class="button primary" type="submit">Enviar mensagem</button>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="Informações de contato">
+          <h3>Atendimento Universe</h3>
+          <p><strong>Telefone:</strong> (61) 3000-1000</p>
+          <p><strong>WhatsApp:</strong> (61) 93000-0000</p>
+          <p><strong>E-mail:</strong> atendimento@supermercadouniverse.example</p>
+          <p><strong>Endereço administrativo:</strong> Quadra Comercial 100, Bloco A, Brasília - DF</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram do Supermercado Universe">Instagram</a>
+            <a href="#" aria-label="Facebook do Supermercado Universe">Facebook</a>
+            <a href="#" aria-label="YouTube do Supermercado Universe">YouTube</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="#home">Universe</a>
+        <p>Supermercado completo para quem procura economia, variedade e atendimento de verdade.</p>
+      </div>
+
+      <div>
+        <h2>Links rapidos</h2>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#selecionar-loja">Selecionar loja</a>
+        <a href="#lojas">Nossas lojas</a>
+        <a href="#clube">Clube Universe+</a>
+        <a href="#express">Universe Express</a>
+        <a href="#adega">Adega</a>
+        <a href="#ajuda">Ajuda</a>
+        <a href="#contato">Fale conosco</a>
+      </div>
+
+      <div>
+        <h2>Atendimento</h2>
+        <p>(61) 3000-1000</p>
+        <p>(61) 93000-0000</p>
+        <p>Segunda a sábado, 8h às 20h</p>
+      </div>
+
+      <div>
+        <h2>Redes sociais</h2>
+        <a href="#" aria-label="Instagram do Universe">Instagram</a>
+        <a href="#" aria-label="Facebook do Universe">Facebook</a>
+        <a href="#" aria-label="YouTube do Universe">YouTube</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Supermercado Universe. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
